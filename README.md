@@ -1,0 +1,3 @@
+﻿Para esta atividade foi usado o Python na ferramenta VScode. Logo, para executar basta clicar nos arquivos com o botão direito do mouse e abrir com VScode. Nos meus testes, o código paralelo levou 3.30 segundos e o sequencial levou 7.81
+
+Escalonamento: A tarefa com mais prioridade (neste caso "arrumar cama") é forçada a ir para o processo 0. As demais tarefas foram distribuídas em round-robin entre os processos começando no processo 1. Após os processos 1 e 2 terminarem suas tarefas, as tarefas voltam a partir do processo 0, isto para que o processo 0 não se sobrecarregue enquanto trabalha com a tarefa "arrumar cama". Foi assinado um tempo em segundos para cada tarefa com fins de comparação.
